@@ -393,7 +393,7 @@ PAGE = r"""
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#100609">
+<meta name="theme-color" content="#060910">
 <title>HASIYA | Free Likes Giveaway</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
@@ -418,7 +418,7 @@ footer{text-align:center;color:#8c737c;font-size:9px;letter-spacing:2px;padding:
 </style>
 </head>
 <body>
-<header><div class="logo">ShadowXcheatZz</div><div class="live"><i class="dot"></i>GIVEAWAY LIVE</div></header>
+<header><div class="logo">Hasiya</div><div class="live"><i class="dot"></i>GIVEAWAY LIVE</div></header>
 <main>
 <section class="hero"><div class="eyebrow">FREE FIRE COMMUNITY EVENT</div><h1>FREE <em>LIKES</em><br>GIVEAWAY</h1><p>Register your details and join the live random draw.</p>
 <div class="stats"><div class="stat"><b id="participantCount">0</b><small>REGISTERED</small></div><div class="stat"><b id="winnerCount">0</b><small>WINNERS</small></div></div></section>
@@ -435,7 +435,7 @@ footer{text-align:center;color:#8c737c;font-size:9px;letter-spacing:2px;padding:
 <label>ADMIN USERNAME<input id="adminUser" autocomplete="username" placeholder="Admin username"></label><label>ADMIN PASSWORD<input id="adminPass" type="password" autocomplete="current-password" placeholder="Admin password"></label><button class="primary" id="loginBtn">ADMIN LOGIN</button><div id="adminMsg" class="msg"></div>
 <div id="adminControls" hidden><label>NUMBER OF WINNERS<input id="winnerInput" type="number" min="1" max="1000" value="5"></label><button class="primary" id="spinBtn">SPIN & SELECT WINNERS</button><button class="secondary" id="logoutBtn">LOG OUT</button><div class="sub">Only you can start the draw. Each participant can win only once.</div><button class="secondary" id="regBtn">STOP REGISTRATION</button><h2 style="margin-top:15px">BACKUP</h2><button class="secondary" id="backupBtn">DOWNLOAD BACKUP ↓</button><label>CHOOSE BACKUP FILE<input type="file" id="backupFile" accept=".txt,text/plain"></label><textarea id="backupText" rows="6" style="width:100%" placeholder="Name · phone · ID 12345678"></textarea><button class="secondary" id="importBtn">ADD BACKUP</button><div id="importMsg" class="sub" style="white-space:pre-line"></div><h2 style="margin-top:15px">WINNERS LIST</h2><div id="adminWinners" class="admin-list"></div><button class="secondary" id="pdfBtn">DOWNLOAD WINNERS PDF ↓</button><h2 style="margin-top:15px">REGISTERED MEMBERS</h2><div id="adminParticipants" class="admin-list"></div></div>
 </div></details></section>
-</main><footer>ShadowXcheatZz • FAIR RANDOM GIVEAWAY</footer><div id="toast"></div>
+</main><footer>HASIYA • FAIR RANDOM GIVEAWAY</footer><div id="toast"></div>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
