@@ -194,8 +194,8 @@ def check_winner():
 @app.post("/api/admin/login")
 def admin_login():
     data = request.get_json(silent=True) or {}
-    username = "ShadowXcheatZz"
-    password = "6969"
+    username = "Hasiya"
+    password = "rehan123"
     supplied_user = str(data.get("username", ""))
     supplied_pass = str(data.get("password", ""))
     if not secrets.compare_digest(supplied_user, username) or not secrets.compare_digest(supplied_pass, password):
@@ -338,7 +338,7 @@ def winners_pdf():
         ("TOPPADDING", (0, 0), (-1, -1), 8),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 8),
     ]))
-    doc.build([Paragraph("ShadowXcheatZz", title),
+    doc.build([Paragraph("HASIYA", title),
                Paragraph(f"Giveaway Winners &bull; Total: {len(winners)}", centre),
                Spacer(1, 20), table])
     buffer.seek(0)
@@ -394,7 +394,7 @@ PAGE = r"""
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#100609">
-<title>ShadowXcheatZz | Free Likes Giveaway</title>
+<title>HASIYA | Free Likes Giveaway</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
 :root{--bg:#100609;--panel:#1b0b10;--red:#ff3b5c;--red2:#b81735;--line:#612033;--muted:#c3a9b0;--white:#fff7f8}
