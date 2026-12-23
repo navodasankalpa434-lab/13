@@ -418,7 +418,7 @@ footer{text-align:center;color:#8c737c;font-size:9px;letter-spacing:2px;padding:
 </style>
 </head>
 <body>
-<header><div class="logo">Hasiya</div><div class="live"><i class="dot"></i>GIVEAWAY LIVE</div></header>
+<header><div class="logo">Hasiya store</div><div class="live"><i class="dot"></i>GIVEAWAY LIVE</div></header>
 <main>
 <section class="hero"><div class="eyebrow">FREE FIRE COMMUNITY EVENT</div><h1>FREE <em>LIKES</em><br>GIVEAWAY</h1><p>Register your details and join the live random draw.</p>
 <div class="stats"><div class="stat"><b id="participantCount">0</b><small>REGISTERED</small></div><div class="stat"><b id="winnerCount">0</b><small>WINNERS</small></div></div></section>
